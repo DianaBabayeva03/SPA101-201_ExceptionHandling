@@ -1,0 +1,15 @@
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\bin\Debug\net8.0\exceptionHandlinggg.exe
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\bin\Debug\net8.0\exceptionHandlinggg.deps.json
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\bin\Debug\net8.0\exceptionHandlinggg.runtimeconfig.json
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\bin\Debug\net8.0\exceptionHandlinggg.dll
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\bin\Debug\net8.0\exceptionHandlinggg.pdb
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.AssemblyInfo.cs
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.sourcelink.json
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.dll
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\refint\exceptionHandlinggg.dll
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.pdb
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\exceptionHandlinggg.genruntimeconfig.cache
+C:\Users\HP\Desktop\csharp-intro\exceptionHandlinggg\exceptionHandlinggg\obj\Debug\net8.0\ref\exceptionHandlinggg.dll

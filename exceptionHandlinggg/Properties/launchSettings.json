@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "exceptionHandlinggg": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
